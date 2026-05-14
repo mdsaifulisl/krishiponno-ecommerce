@@ -539,7 +539,7 @@
 @media (max-width: 768px) {
   .search-suggestions-overlay {
     position: fixed;
-    top: 130px; /* মোবাইল লোগো এবং সার্চবারের নিচে পজিশন */
+    top: 110px; /* মোবাইল লোগো এবং সার্চবারের নিচে পজিশন */
     left: 15px;
     right: 15px;
     max-height: 65vh;

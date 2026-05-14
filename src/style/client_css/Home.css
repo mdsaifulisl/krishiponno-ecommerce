@@ -301,3 +301,182 @@
     width: 160px;
   } */
 }
+
+
+
+
+
+/* --- Horizontal Scroll Fix --- */
+.category-scroll-wrapper {
+  overflow-x: auto; /* মোবাইলে স্ক্রোল হবে */
+  -webkit-overflow-scrolling: touch;
+  gap: 1.5rem; /* বুটস্ট্র্যাপের গ্যাপের বিকল্প */
+  padding: 10px 0;
+}
+
+/* স্ক্রোলবার হাইড করার জন্য */
+.category-scroll-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 90px; /* মোবাইল রেসপন্সিভনেস নিশ্চিত করে */
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.category-item:hover {
+  transform: translateY(-8px);
+}
+
+/* Icon Container */
+.icon-circle {
+  width: 65px;
+  height: 65px;
+  background-color: var(--off-white);
+  color: var(--primary-green);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid var(--soft-gray);
+}
+
+.category-item:hover .icon-circle {
+  background-color: var(--primary-green);
+  color: #ffffff;
+  border-color: var(--harvest-orange);
+  box-shadow: 0 8px 15px rgba(46, 125, 50, 0.25) !important;
+}
+
+/* Category Text Style */
+.category-text {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--deep-charcoal);
+  white-space: nowrap; /* টেক্সট এক লাইনে রাখার জন্য */
+  transition: color 0.3s ease;
+}
+
+.category-item:hover .category-text {
+  color: var(--primary-green);
+}
+
+/* --- Mobile View Adjustments --- */
+@media (max-width: 768px) {
+  .icon-circle {
+    width: 55px;
+    height: 55px;
+    font-size: 1.3rem;
+  }
+  
+  .category-text {
+    font-size: 0.8rem;
+  }
+
+  .category-scroll-wrapper {
+    gap: 1rem;
+    padding-left: 10px; 
+  }
+}
+
+
+
+
+
+
+
+.why-choose-us {
+  background-color: var(--white);
+}
+
+.feature-card {
+  height: 100%;
+  background: var(--off-white);
+  border: 1px solid var(--soft-gray);
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.feature-card:hover {
+  background: #ffffff;
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-color: var(--primary-green);
+}
+
+/* Icon Styling */
+.feature-icon-wrapper {
+  font-size: 2.2rem;
+  color: var(--primary-green);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-icon-wrapper {
+  color: var(--harvest-orange);
+  transform: rotateY(360deg); /* হোভার করলে আইকনটি একবার ঘুরবে */
+}
+
+/* Title Styling */
+.feature-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--deep-charcoal);
+  margin-bottom: 10px;
+}
+
+/* Description Styling */
+.feature-desc {
+  font-size: 0.85rem;
+  color: var(--dark-gray);
+  line-height: 1.5;
+}
+
+/* --- Mobile View Adjustments --- */
+@media (max-width: 768px) {
+  .feature-card {
+    padding: 20px 10px !important;
+  }
+  
+  .feature-icon-wrapper {
+    font-size: 1.8rem;
+  }
+  
+  .feature-title {
+    font-size: 0.95rem;
+  }
+  
+  .feature-desc {
+    font-size: 0.75rem;
+  }
+}
+
+
+
+/* --- Recent Blogs Section --- */
+.recent-blogs-section {
+  background-color: var(--white);
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--deep-charcoal);
+  margin-bottom: 8px;
+}
+
+.title-underline {
+  width: 50px;
+  height: 4px;
+  background: var(--harvest-orange);
+  border-radius: 2px;
+}
