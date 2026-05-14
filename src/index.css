@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+/* --- Variables --- */
+:root {
+  --primary-green: #2E7D32;
+  --harvest-orange: #F57C00;
+  --off-white: #F8F9FA;
+  --deep-charcoal: #212121;
+  --dark-gray: #333333;
+  --light-gray: #EEEEEE;
+  --soft-gray: #DEE2E6;
+  --alert-red: #D32F2F;
+  --success-green: #388E3C;
+  --white: #ffffff;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
+/* --- Variables --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+/* color class */
+
+.text-primary {
+  color: var(--primary-green);
+}
+.bg-primary {
+  background-color: var(--primary-green);
+}
+
+.text-white {
+  color: var(--white)!important;
+}
+
+
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--off-white);
+  color: var(--dark-gray);
+   font-family: "Poppins", "Hind Siliguri" sans-serif;
+}
+
+
+
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+/* 3. Custom Button Styles */
+.btn-primary-kb {
+  background-color: var(--primary-green);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.btn-primary-kb:hover {
+  background-color: #246327; /* Darker green for hover */
+  transform: translateY(-2px);
+  color: white;
+}
+
+.btn-accent-kb {
+  background-color: var(--harvest-orange);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* 4. Product & Blog Cards (No Tables used as per SRS) */
+.kb-card {
+  background: white;
+  border: 1px solid var(--soft-gray);
+  border-radius: 12px;
+  padding: 15px;
+  transition: var(--transition);
+  height: 100%;
+}
+
+.kb-card:hover {
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* 5. Typography */
+h1, h2, h3, .brand-logo {
+  color: var(--primary-green);
+  font-weight: 700;
+}
+/* Typography for Paragraphs */
+p {
+  line-height: 1.6;
+  color: var(--dark-gray);
+  margin-bottom: 1rem;
+  font-size: 1rem; /* Default size */
+}
+
+.text-small {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.text-bold {
+  font-weight: 600;
+}
+.text-muted-kb {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* 6. Form Styling (React Hook Form Integration ready) */
+.kb-input {
+  border: 1px solid var(--soft-gray);
+  padding: 10px 15px;
+  border-radius: 8px;
+  width: 100%;
+  outline: none;
+}
+
+.kb-input:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.1);
+}
+
+/* 7. Badge & Labels */
+.badge-sale {
+  background-color: var(--harvest-orange);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+/* 8. Admin Sidebar Elements */
+.admin-sidebar {
+  background-color: var(--deep-charcoal);
+  min-height: 100vh;
+  color: var(--light-gray);
+}
+
+.admin-link {
+  padding: 12px 20px;
+  display: block;
+  border-bottom: 1px solid #333;
+}
+
+.admin-link:hover {
+  background-color: var(--primary-green);
+}
+
+/* 9. Utilities */
+.section-padding {
+  padding: 60px 0;
+}
+
+.sticky-top-custom {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background: var(--deep-charcoal);
+}
+
+
+
+
+
+/* --- Responsive Enhancements --- */
+
+/* 1. Typography Responsiveness */
+@media (max-width: 768px) {
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.75rem; }
+  h3 { font-size: 1.5rem; }
+  
+  .section-padding {
+    padding: 40px 0; 
+  }
+}
+
+/* 2. Container Padding for Mobile */
+@media (max-width: 576px) {
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  
+  .kb-card {
+    padding: 10px; 
+  }
+}
+
+/* 3. Header & Navigation Mobile Adjustments */
+/* SRS অনুযায়ী ২-লেয়ার হেডার মোবাইলে স্ট্যাক হবে */
+@media (max-width: 991px) {
+  .top-header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+  }
+  
+  .search-bar-container {
+    order: 3; 
+    width: 100%;
+  }
+
+  .admin-sidebar {
+    min-height: auto;
+  }
+}
+
+.kb-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+@media (max-width: 480px) {
+  .kb-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+
+/* 5. Custom Hamburger Menu Icon Color */
+.navbar-toggler {
+  border-color: var(--soft-gray);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+  outline: 2px solid var(--primary-green);
+}
+
+/* 6. Admin Panel Table-to-Card Responsive */
+/* যেহেতু আপনি টেবিল ব্যবহার করবেন না, এই ক্লাসটি লিস্ট আইটেমকে সুন্দর করবে */
+@media (max-width: 768px) {
+  .admin-order-card, .admin-product-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: left;
+  }
+}

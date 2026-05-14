@@ -1,0 +1,303 @@
+/* --- HomeHero Section Styles --- */
+.home-hero-section {
+  width: 100%;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.hero-swiper {
+  width: 100%;
+  height: 480px; /* ডেস্কটপ হাইট */
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* স্লাইড ওভারল্যাপিং ফিক্স */
+.hero-swiper .swiper-slide {
+  opacity: 0 !important;
+  transition: opacity 1s ease-in-out;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-swiper .swiper-slide-active {
+  opacity: 1 !important;
+  pointer-events: auto;
+  z-index: 1;
+}
+
+.hero-slide-item {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* টেক্সট সেন্টারিং এর জন্য */
+  position: relative;
+}
+
+/* কন্টেন্ট এনিমেশন এবং স্টাইল */
+.hero-content {
+  color: #ffffff;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.swiper-slide-active .hero-content {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.hero-badge {
+  background: var(--harvest-orange);
+  color: white;
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: inline-block;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 35px;
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+/* Swiper Navigation UI */
+:root {
+  --swiper-theme-color: #ffffff;
+  --swiper-navigation-size: 20px;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  background: rgba(255, 255, 255, 0.15);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white !important;
+  backdrop-filter: blur(8px);
+  transition: 0.3s;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 10px;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 18px !important;
+  font-weight: bold;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: var(--primary-green);
+  border-color: var(--primary-green);
+}
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: white !important;
+  opacity: 0.5;
+}
+
+.swiper-pagination-bullet-active {
+  width: 30px;
+  border-radius: 5px;
+  opacity: 1;
+  background: var(--harvest-orange) !important;
+}
+
+/* Keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 991px) {
+  .hero-swiper {
+    height: 400px;
+  }
+  .hero-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-hero-section {
+    padding-top: 1rem;
+  }
+
+  .hero-swiper {
+    height: 300px;
+    border-radius: 15px;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+  }
+
+  .hero-btn {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none;
+  }
+}
+
+
+
+
+
+
+
+
+/* --- Container & Wrapper --- */
+
+
+
+.section-title {
+
+  font-size: 1.8rem;
+
+  font-weight: 800;
+
+  color: var(--deep-charcoal);
+
+  margin-bottom: 8px;
+
+}
+
+
+
+.title-underline {
+
+  width: 50px;
+
+  height: 4px;
+
+  background: var(--harvest-orange);
+
+  border-radius: 2px;
+
+}
+
+
+
+
+
+
+
+.product-scroll-container {
+  overflow: hidden; 
+  width: 100%;
+  padding: 20px 0;
+  position: relative;
+}
+
+.scroll-wrapper {
+  display: flex;
+  gap: 20px;
+  width: max-content; 
+  animation: infiniteScroll 50s linear infinite; 
+}
+
+.product-scroll-container:hover .scroll-wrapper {
+  animation-play-state: paused;
+}
+
+/* --- Product Card Styles --- */
+.product-link {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+.home-product-card {
+  background: var(--white);
+  border: 1px solid var(--soft-gray);
+  border-radius: 10px;
+  padding: 10px;
+  transition: all 0.3s ease;
+  width: 200px;
+  text-align: center;
+  flex-shrink: 0; /* কার্ড ছোট হয়ে যাওয়া রোধ করবে */
+}
+
+.home-product-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px); /* স্কেল এর চেয়ে translateY বেশি সুন্দর লাগে */
+  border-color: var(--primary-green);
+}
+
+.card-header img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-product-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--deep-charcoal);
+  margin: 10px 0;
+  height: 40px; 
+  overflow: hidden;
+}
+
+.card-price {
+  font-weight: 800;
+  color: var(--primary-green);
+  font-size: 16px;
+}
+
+/* --- Infinite Animation Keyframes --- */
+@keyframes infiniteScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%); 
+  }
+}
+
+
+@media (max-width: 768px) {
+  .scroll-wrapper {
+    gap: 10px;
+    animation: infiniteScroll 50s linear infinite;
+  }
+  /* .home-product-card {
+    width: 160px;
+  } */
+}

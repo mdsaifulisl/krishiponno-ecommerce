@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "name": "গার্ডেনিং হ্যান্ড টুল সেট (৫ পিস)",
+    "slug": "gardening-hand-tool-set",
+    "category": "tools",
+    "categoryName": "কৃষি যন্ত্রপাতি",
+    "subcategory": "gardening-tools",
+    "subName": "গার্ডেনিং টুলস",
+    "price": 850,
+    "discountPrice": 750,
+    "image": [
+      "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 15,
+    "rating": 4.8,
+    "description": "মজবুত স্টিল দিয়ে তৈরি বাগান করার প্রয়োজনীয় ৫টি টুলের সেট।"
+  },
+  {
+    "id": 2,
+    "name": "উন্নত মানের নিম তেল কীটনাশক",
+    "slug": "neem-oil-insecticide",
+    "category": "fertilizer",
+    "categoryName": "জৈব সার ও কীটনাশক",
+    "subcategory": "organic",
+    "subName": "প্রাকৃতিক কীটনাশক",
+    "price": 250,
+    "discountPrice": null,
+    "image": [
+      "https://images.unsplash.com/photo-1615811361523-6bd03d7748e7?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 0,
+    "rating": 4.5,
+    "description": "গাছের পোকা দমনে শতভাগ কার্যকর প্রাকৃতিক নিম তেল।"
+  },
+  {
+    "id": 3,
+    "name": "স্প্রে বোতল ২ লিটার",
+    "slug": "spray-bottle-2-liter",
+    "category": "tools",
+    "categoryName": "কৃষি যন্ত্রপাতি",
+    "subcategory": "sprayers",
+    "subName": "স্প্রে মেশিন",
+    "price": 450,
+    "discountPrice": 390,
+    "image": [
+      "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 20,
+    "rating": 4.4,
+    "description": "কীটনাশক ও পানি স্প্রে করার জন্য টেকসই বোতল।"
+  },
+  {
+    "id": 4,
+    "name": "জৈব ভার্মি কম্পোস্ট সার",
+    "slug": "vermi-compost-fertilizer",
+    "category": "fertilizer",
+    "categoryName": "জৈব সার ও কীটনাশক",
+    "subcategory": "organic-fertilizer",
+    "subName": "জৈব সার",
+    "price": 320,
+    "discountPrice": 280,
+    "image": [
+      "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 30,
+    "rating": 4.7,
+    "description": "সব ধরনের গাছের দ্রুত বৃদ্ধির জন্য কার্যকর জৈব সার।"
+  },
+  {
+    "id": 5,
+    "name": "মিনি পাওয়ার টিলার",
+    "slug": "mini-power-tiller",
+    "category": "machines",
+    "categoryName": "কৃষি মেশিনারি",
+    "subcategory": "cultivation-machines",
+    "subName": "চাষাবাদ মেশিন",
+    "price": 25500,
+    "discountPrice": 24000,
+    "image": [
+      "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 5,
+    "rating": 4.9,
+    "description": "ছোট ও মাঝারি জমি চাষের জন্য শক্তিশালী টিলার।"
+  },
+  {
+    "id": 6,
+    "name": "ড্রিপ ইরিগেশন কিট",
+    "slug": "drip-irrigation-kit",
+    "category": "irrigation",
+    "categoryName": "সেচ ব্যবস্থা",
+    "subcategory": "watering-system",
+    "subName": "ড্রিপ সেচ",
+    "price": 1200,
+    "discountPrice": 1050,
+    "image": [
+      "https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 18,
+    "rating": 4.6,
+    "description": "কম পানিতে কার্যকর সেচের আধুনিক ড্রিপ কিট।"
+  },
+  {
+    "id": 7,
+    "name": "হাইব্রিড টমেটো বীজ",
+    "slug": "hybrid-tomato-seeds",
+    "category": "seeds",
+    "categoryName": "বীজ সংগ্রহ",
+    "subcategory": "vegetable-seeds",
+    "subName": "সবজি বীজ",
+    "price": 180,
+    "discountPrice": 150,
+    "image": [
+      "https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 50,
+    "rating": 4.5,
+    "description": "উচ্চ ফলনশীল উন্নত জাতের টমেটো বীজ।"
+  },
+  {
+    "id": 8,
+    "name": "স্টিলের কোদাল",
+    "slug": "steel-shovel",
+    "category": "tools",
+    "categoryName": "কৃষি যন্ত্রপাতি",
+    "subcategory": "hand-tools",
+    "subName": "হাতিয়ার",
+    "price": 650,
+    "discountPrice": 580,
+    "image": [
+      "https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 12,
+    "rating": 4.3,
+    "description": "মজবুত স্টিলের তৈরি টেকসই কোদাল।"
+  },
+  {
+    "id": 9,
+    "name": "অর্গানিক গ্রো ব্যাগ",
+    "slug": "organic-grow-bag",
+    "category": "gardening",
+    "categoryName": "বাগান সামগ্রী",
+    "subcategory": "grow-bags",
+    "subName": "গ্রো ব্যাগ",
+    "price": 220,
+    "discountPrice": 180,
+    "image": [
+      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 40,
+    "rating": 4.4,
+    "description": "ছাদ বাগানের জন্য উপযোগী উন্নত মানের গ্রো ব্যাগ।"
+  },
+  {
+    "id": 10,
+    "name": "রাইস সিডার মেশিন",
+    "slug": "rice-seeder-machine",
+    "category": "machines",
+    "categoryName": "কৃষি মেশিনারি",
+    "subcategory": "planting-machines",
+    "subName": "রোপণ মেশিন",
+    "price": 18500,
+    "discountPrice": 17200,
+    "image": [
+      "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 3,
+    "rating": 4.7,
+    "description": "ধান বপনের জন্য আধুনিক ও দ্রুতগতির মেশিন।"
+  },
+  {
+    "id": 11,
+    "name": "কোকোপিট ব্লক",
+    "slug": "cocopeat-block",
+    "category": "fertilizer",
+    "categoryName": "জৈব সার ও কীটনাশক",
+    "subcategory": "soil-conditioner",
+    "subName": "মাটির উন্নয়ন",
+    "price": 140,
+    "discountPrice": 120,
+    "image": [
+      "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 60,
+    "rating": 4.5,
+    "description": "গাছের মাটির আর্দ্রতা ধরে রাখতে কার্যকর কোকোপিট।"
+  },
+  {
+    "id": 12,
+    "name": "ডিজিটাল মাটি আর্দ্রতা মিটার",
+    "slug": "soil-moisture-meter",
+    "category": "tools",
+    "categoryName": "কৃষি যন্ত্রপাতি",
+    "subcategory": "measuring-tools",
+    "subName": "পরিমাপক যন্ত্র",
+    "price": 950,
+    "discountPrice": 850,
+    "image": [
+      "https://images.unsplash.com/photo-1516054575922-f0b8eeadec1a?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 14,
+    "rating": 4.6,
+    "description": "মাটির আর্দ্রতা সহজে পরিমাপ করার ডিজিটাল ডিভাইস।"
+  },
+  {
+    "id": 13,
+    "name": "ফল গাছ কাটার প্রুনার",
+    "slug": "fruit-tree-pruner",
+    "category": "tools",
+    "categoryName": "কৃষি যন্ত্রপাতি",
+    "subcategory": "cutting-tools",
+    "subName": "কাটিং টুলস",
+    "price": 550,
+    "discountPrice": 490,
+    "image": [
+      "https://images.unsplash.com/photo-1599685315640-4f5d5f14c2a6?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 25,
+    "rating": 4.7,
+    "description": "ডালপালা ছাঁটাইয়ের জন্য ধারালো ও টেকসই প্রুনার।"
+  },
+  {
+    "id": 14,
+    "name": "হাই প্রেসার স্প্রে মেশিন",
+    "slug": "high-pressure-sprayer",
+    "category": "machines",
+    "categoryName": "কৃষি মেশিনারি",
+    "subcategory": "sprayers",
+    "subName": "স্প্রে মেশিন",
+    "price": 4200,
+    "discountPrice": 3900,
+    "image": [
+      "https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 8,
+    "rating": 4.8,
+    "description": "বড় জমিতে দ্রুত স্প্রে করার জন্য শক্তিশালী মেশিন।"
+  },
+  {
+    "id": 15,
+    "name": "সূর্যমুখী বীজ",
+    "slug": "sunflower-seeds",
+    "category": "seeds",
+    "categoryName": "বীজ সংগ্রহ",
+    "subcategory": "flower-seeds",
+    "subName": "ফুলের বীজ",
+    "price": 120,
+    "discountPrice": 95,
+    "image": [
+      "https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 70,
+    "rating": 4.3,
+    "description": "উজ্জ্বল সূর্যমুখী ফুলের জন্য উন্নত মানের বীজ।"
+  },
+  {
+    "id": 16,
+    "name": "পোর্টেবল পানি পাম্প",
+    "slug": "portable-water-pump",
+    "category": "irrigation",
+    "categoryName": "সেচ ব্যবস্থা",
+    "subcategory": "water-pumps",
+    "subName": "পানি পাম্প",
+    "price": 6800,
+    "discountPrice": 6400,
+    "image": [
+      "https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 6,
+    "rating": 4.6,
+    "description": "সেচ ব্যবস্থার জন্য শক্তিশালী ও সহজে বহনযোগ্য পাম্প।"
+  },
+  {
+    "id": 17,
+    "name": "ছাদ বাগানের টব সেট",
+    "slug": "roof-garden-pot-set",
+    "category": "gardening",
+    "categoryName": "বাগান সামগ্রী",
+    "subcategory": "pots",
+    "subName": "টব ও প্লান্টার",
+    "price": 1450,
+    "discountPrice": 1290,
+    "image": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 22,
+    "rating": 4.7,
+    "description": "ছাদ বাগানের জন্য বিভিন্ন সাইজের টবের সেট।"
+  },
+  {
+    "id": 18,
+    "name": "ধানের জৈব সার",
+    "slug": "organic-rice-fertilizer",
+    "category": "fertilizer",
+    "categoryName": "জৈব সার ও কীটনাশক",
+    "subcategory": "organic-fertilizer",
+    "subName": "ধানের সার",
+    "price": 390,
+    "discountPrice": 350,
+    "image": [
+      "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 35,
+    "rating": 4.5,
+    "description": "ধান চাষের জন্য বিশেষভাবে তৈরি জৈব সার।"
+  },
+  {
+    "id": 19,
+    "name": "মাল্টি নোজল হোস পাইপ",
+    "slug": "multi-nozzle-hose-pipe",
+    "category": "irrigation",
+    "categoryName": "সেচ ব্যবস্থা",
+    "subcategory": "watering-tools",
+    "subName": "পানি দেওয়ার সরঞ্জাম",
+    "price": 780,
+    "discountPrice": 690,
+    "image": [
+      "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 17,
+    "rating": 4.4,
+    "description": "বিভিন্ন মোডে পানি ছিটানোর সুবিধাসহ হোস পাইপ।"
+  },
+  {
+    "id": 20,
+    "name": "বীজ সংরক্ষণ বক্স",
+    "slug": "seed-storage-box",
+    "category": "storage",
+    "categoryName": "সংরক্ষণ সামগ্রী",
+    "subcategory": "containers",
+    "subName": "স্টোরেজ বক্স",
+    "price": 560,
+    "discountPrice": 500,
+    "image": [
+      "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=400&q=80"
+    ],
+    "stock": 28,
+    "rating": 4.2,
+    "description": "বীজ নিরাপদে সংরক্ষণের জন্য বায়ুরোধী বক্স।"
+  }
+]
